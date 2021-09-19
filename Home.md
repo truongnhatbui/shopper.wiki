@@ -1,1 +1,1 @@
-Welcome to the shopper wiki!
+The frequent shopper app will make retail client more profitable through brand loyalty and it will help shoppers save money at retail sites. Shoppers can download the app for free and use QR codes at the retail sites rather than loyalty cards that can be lost. The project team will work internal and external customers to create a stable, reliable app. All work will be done at our headquarters commencing on April 3 and finishing on August 20.
